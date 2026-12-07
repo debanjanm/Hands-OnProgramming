@@ -24,7 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def notebooks(only=None):
     files = sorted(p for p in ROOT.rglob("[0-9][0-9]-*.ipynb")
-                   if "12-Practice-And-Projects" not in p.parts and ".ipynb_checkpoints" not in p.parts)
+                   if "13-Practice-And-Projects" not in p.parts and ".ipynb_checkpoints" not in p.parts)
     return [p for p in files if not only or only in str(p)]
 
 

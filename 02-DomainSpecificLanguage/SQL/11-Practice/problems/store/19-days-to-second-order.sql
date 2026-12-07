@@ -4,5 +4,5 @@
 --   first_order_date, second_order_date, days_between (whole days between the two, second minus
 --   first). Order the orders of a customer by order_date, then order_id, to decide which is first
 --   and second. Sort by customer_id.
--- Hint: see 03-Window-Functions/01-Window-Functions and 01-Basics/05-Dates-And-Times (julianday)
+-- Hint: see 05-Window-Functions/01-Window-Functions and 01-Basics/05-Dates-And-Times (julianday)
 -- Ordered: yes

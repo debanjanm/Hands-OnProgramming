@@ -11,11 +11,15 @@ easy to experiment with.
 |---|---|---|
 | [01-GeneralPurposeLanguage](01-GeneralPurposeLanguage/README.md) | Python | 123 notebooks from syntax through OOP and design patterns, async, the standard library, NumPy, Pandas, visualization and applied Python, plus practice exercises and projects |
 | [02-DomainSpecificLanguage](02-DomainSpecificLanguage/README.md) | SQL | 38 notebooks on SQLite: querying, windows, patterns, schema design, performance, JSON/FTS, dialects, plus auto-checked practice problems |
-| [03-Scripting](03-Scripting/README.md) | Bash | 9 notebooks: shell fundamentals, control flow, functions, strings and arrays, pipes, text tools, files, processes and signals, advanced bash |
+| [03-Scripting](03-Scripting/README.md) | Bash | 21 notebooks: shell fundamentals, control flow, functions, strings and arrays, pipes, text tools, files, processes and signals, advanced bash |
 
 Each category folder is named by kind, not by language, so a second language
 in the same category (e.g. another general-purpose or scripting language)
 slots in as a sibling folder without renaming anything.
+
+## Reorganization checkpoint
+
+Phase 2 has reorganized file locations and study order. [Migration guide](docs/MIGRATION.md) · [Validation](docs/PHASE2_VALIDATION.md) · [Phase checklist](PLAN.md). Notebook presentation changes begin in Phase 3.
 
 ## Conventions
 

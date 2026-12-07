@@ -1,5 +1,7 @@
 # Phase 1 validation — 25 November 2026
 
+Historical Phase 1 checkpoint. For current file locations and commands, see [Phase 2 validation](PHASE2_VALIDATION.md).
+
 Only inventory, correctness fixes, and compatibility fixes are applied. Original folder locations and notebook teaching structure are retained. Phase 2 and later are pending. No changes were staged or committed.
 
 ## Checked environments

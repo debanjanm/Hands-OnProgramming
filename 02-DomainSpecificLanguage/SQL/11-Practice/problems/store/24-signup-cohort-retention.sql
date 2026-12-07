@@ -5,5 +5,5 @@
 --   least one non-cancelled order placed in the calendar month right after their signup month),
 --   retention_pct = ROUND(100.0 * retained / cohort_size, 2). Include cohorts with zero retained.
 --   Sort by cohort_month.
--- Hint: see 04-Patterns/05-Cohorts-Retention-And-Funnels
+-- Hint: see 06-Patterns/05-Cohorts-Retention-And-Funnels
 -- Ordered: yes

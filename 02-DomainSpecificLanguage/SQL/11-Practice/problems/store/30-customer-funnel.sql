@@ -8,5 +8,5 @@
 --   rating. Return stage_no (1-5), stage (the quoted names), customers (count), pct_of_signups
 --   (ROUND(100.0 * customers / stage-1 count, 2)). Sort by stage_no.
 -- Hint: per-customer flags in a CTE, then UNION ALL one row per stage: see
---   04-Patterns/05-Cohorts-Retention-And-Funnels
+--   06-Patterns/05-Cohorts-Retention-And-Funnels
 -- Ordered: yes

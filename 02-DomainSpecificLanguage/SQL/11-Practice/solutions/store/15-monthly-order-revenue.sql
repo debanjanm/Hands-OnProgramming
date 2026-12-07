@@ -4,8 +4,7 @@
 --   'YYYY-MM', column month) return month, orders (number of distinct such orders that have at
 --   least one item), revenue (SUM(quantity * unit_price) of their items, ROUND(x, 2)). Sort by
 --   month ascending.
--- Hint: strftime('%Y-%m', d): see 01-Basics/05-Dates-And-Times and 04-Patterns/04-Time-Series-
---   Patterns
+-- Hint: strftime('%Y-%m', d): see 01-Basics/05-Dates-And-Times and 06-Patterns/04-Time-Series-Patterns
 -- Ordered: yes
 
 SELECT strftime('%Y-%m', o.order_date) AS month,

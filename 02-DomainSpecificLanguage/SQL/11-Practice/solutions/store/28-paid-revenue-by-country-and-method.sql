@@ -4,7 +4,7 @@
 --   customer who placed the order; customers with NULL country are excluded) and one column per
 --   method. Return country, card, paypal, upi, bank_transfer where each is SUM(amount) for that
 --   method, ROUND(x, 2), and 0 when the country has no such payments. Sort by country.
--- Hint: see 04-Patterns/03-Pivot-Unpivot-And-Crosstabs
+-- Hint: see 06-Patterns/03-Pivot-Unpivot-And-Crosstabs
 -- Ordered: yes
 
 SELECT c.country,

@@ -4,7 +4,7 @@
 --   refunded_count (status 'refunded'), paid_total (sum of amount of the 'paid' payments,
 --   ROUND(x, 2)). Sort by method.
 -- Hint: SUM(CASE WHEN ... THEN 1 ELSE 0 END): see 02-Querying/02-Aggregation-And-Grouping and
---   04-Patterns/03-Pivot-Unpivot-And-Crosstabs
+--   06-Patterns/03-Pivot-Unpivot-And-Crosstabs
 -- Ordered: yes
 
 SELECT method,

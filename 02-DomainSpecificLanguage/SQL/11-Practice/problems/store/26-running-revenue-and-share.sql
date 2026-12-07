@@ -5,6 +5,5 @@
 --   months in order, ROUND(x, 2)), pct_of_total (the month's revenue as a percentage of all paid
 --   revenue, ROUND(x, 2)). Compute the running and percent values from unrounded sums. Sort by
 --   month.
--- Hint: see 03-Window-Functions/01-Window-Functions (frames) and 04-Patterns/04-Time-Series-
---   Patterns
+-- Hint: see 05-Window-Functions/01-Window-Functions (frames) and 06-Patterns/04-Time-Series-Patterns
 -- Ordered: yes

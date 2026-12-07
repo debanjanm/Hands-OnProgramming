@@ -5,7 +5,7 @@ pandas>=2.2
 matplotlib>=3.8
 # optional: 10-Visualization/03 skips its seaborn sections if missing
 seaborn
-# 11-Applied-Python (all optional: each file skips what is missing)
+# 12-Applied-Python (all optional: each file skips what is missing)
 requests
 httpx
 aiohttp
@@ -20,10 +20,10 @@ pyyaml
 click
 typer
 
-# optional: lets 08-Pandas/09-Input-Output.py also demo Excel read/write
+# optional: lets 09-Pandas/09-Input-Output.py also demo Excel read/write
 openpyxl
 
-# dev tools demoed in 09-Tooling-And-Quality (files skip a tool if it is missing)
+# dev tools demoed in 11-Testing-And-Tooling (files skip a tool if it is missing)
 pytest
 mypy
 black
