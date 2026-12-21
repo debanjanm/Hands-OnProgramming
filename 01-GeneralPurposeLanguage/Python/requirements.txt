@@ -3,6 +3,9 @@
 numpy>=1.26
 pandas>=2.2
 matplotlib>=3.8
+# needed by 08-Pandas/16 (Polars for pandas users)
+polars
+pyarrow
 # optional: 10-Visualization/03 skips its seaborn sections if missing
 seaborn
 # 11-Applied-Python (all optional: each file skips what is missing)

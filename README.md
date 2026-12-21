@@ -9,7 +9,7 @@ easy to experiment with.
 
 | Category | Language(s) | Covers |
 |---|---|---|
-| [01-GeneralPurposeLanguage](01-GeneralPurposeLanguage/README.md) | Python | 123 notebooks from syntax through OOP and design patterns, async, the standard library, NumPy, Pandas, visualization and applied Python, plus practice exercises and projects |
+| [01-GeneralPurposeLanguage](01-GeneralPurposeLanguage/README.md) | Python | 124 notebooks from syntax through OOP and design patterns, async, the standard library, NumPy, Pandas, visualization and applied Python, plus practice exercises and projects |
 | [02-DomainSpecificLanguage](02-DomainSpecificLanguage/README.md) | SQL | 38 notebooks on SQLite: querying, windows, patterns, schema design, performance, JSON/FTS, dialects, plus auto-checked practice problems |
 | [03-Scripting](03-Scripting/README.md) | Bash | 9 notebooks: shell fundamentals, control flow, functions, strings and arrays, pipes, text tools, files, processes and signals, advanced bash |
 

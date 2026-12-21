@@ -17,5 +17,6 @@
 | [13-Advanced-GroupBy-Window-And-Method-Chaining](13-Advanced-GroupBy-Window-And-Method-Chaining.ipynb) | `transform`/`filter`/`apply`, named aggregation, rank, rolling/expanding/ewm, `pipe`, method chaining, `crosstab`, `merge_asof`, `explode` |
 | [14-Text-And-Datetime-Deep-Dive](14-Text-And-Datetime-Deep-Dive.ipynb) | `.str` regex tools, `extract`, `get_dummies`, `.dt` accessor, `Period`, offsets, time zones and DST, `resample` options, messy date parsing |
 | [15-End-To-End-Data-Analysis](15-End-To-End-Data-Analysis.ipynb) | full workflow on synthetic data: clean, validate, merge, KPIs, cohorts, outliers, pipelines, plus pandas anti-patterns with fixes |
+| [16-Polars-For-Pandas-Users](16-Polars-For-Pandas-Users.ipynb) | Polars expressions vs pandas, no index, nulls vs NaN, `over` windows, joins, `pivot`, the lazy API and query plans, pandas round trips; each example checked against pandas |
 
 Each notebook starts with a plain-English cheat sheet for revision.
