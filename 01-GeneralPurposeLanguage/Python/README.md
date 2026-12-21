@@ -215,6 +215,7 @@ Tick items as you finish them (edit this file).
 - [ ] [13-Advanced-GroupBy-Window-And-Method-Chaining](08-Pandas/13-Advanced-GroupBy-Window-And-Method-Chaining.ipynb)
 - [ ] [14-Text-And-Datetime-Deep-Dive](08-Pandas/14-Text-And-Datetime-Deep-Dive.ipynb)
 - [ ] [15-End-To-End-Data-Analysis](08-Pandas/15-End-To-End-Data-Analysis.ipynb)
+- [ ] [16-Polars-For-Pandas-Users](08-Pandas/16-Polars-For-Pandas-Users.ipynb)
 
 **09-Tooling-And-Quality**
 
